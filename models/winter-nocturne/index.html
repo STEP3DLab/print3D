@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <title>Зимний ноктюрн — кружка для 3D-печати · STEP3D.Lab</title>
+  <meta name="description" content="Кружка по фотографии с золотой росписью зимнего города. Вращайте 3D-модель, изучайте размерный чертёж и скачивайте STL и STEP.">
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/viewer.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-brand" viewBox="0 0 40 40"><path d="M3.5 12.5 20 3.6l16.5 8.9L20 21.6Z" fill="none" stroke="currentColor" stroke-width="2.3"/><path d="m4 20 16 8.7L36 20M4 27.5l16 8.7 16-8.7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.4"/><path d="m14.5 12.6 5.5-3 5.5 3-5.5 3Z" fill="#b18a4b"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="m3.5 7.2 8.5-4.8 8.5 4.8v9.6L12 21.6l-8.5-4.8Z"/><path d="m3.7 7.4 8.3 4.7 8.3-4.7M12 12v9"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="m3 15.6 12.6-12.5 5.3 5.3L8.3 21Z"/><path d="m7 12 2.2 2.2m1.3-5.8 2.2 2.2m1.4-5.8 2.1 2.2"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M14.5 4H20v5.5m0-5.5-6.7 6.7M9.5 20H4v-5.5M4 20l6.7-6.7"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-source" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8A11.2 11.2 0 0 0 8.46 22.63c.56.1.76-.24.76-.54v-2.14c-3.11.67-3.77-1.33-3.77-1.33-.51-1.3-1.24-1.64-1.24-1.64-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.24.93.1-.72.39-1.21.71-1.49-2.49-.28-5.11-1.25-5.11-5.54 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.8 10.8 0 0 1 5.62 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.68.11 2.96.71.78 1.15 1.78 1.15 3 0 4.3-2.63 5.26-5.13 5.54.4.35.76 1.03.76 2.07v3.13c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-turn" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="9.2" ry="5.1" transform="rotate(-27 12 12)"/><path d="M5.6 5.8c-1.2 2.5.3 6.5 3.8 10.1 3.8 3.8 7.9 5.4 9.5 3.8s0-5.9-3.7-9.6c-2.1-2.2-4.4-3.7-6.3-4.2"/><circle cx="6.6" cy="5.1" r="1.6" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4.1 9.4A8.1 8.1 0 1 1 4 15M3.5 4.8v5h5.1"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="i-page" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 13h6m-6 4h4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m3 7 9-4.5L21 7l-9 4.5ZM3 12l9 4.5 9-4.5M3 17l9 4.5 9-4.5"/></symbol>
+  <symbol id="i-base" viewBox="0 0 24 24"><path d="M3 20h18M12 3v11m-4-4 4 4 4-4M5.5 16h13"/></symbol>
+  <symbol id="i-support" viewBox="0 0 24 24"><path d="M3 20h18M6 20V6h4m7 14V8m-4 12v-4m-3-9h7a3 3 0 0 1 0 6h-3"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 11v5m0-9v.5"/></symbol>
+</svg>
+
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="#model" aria-label="STEP3D.Lab — к модели"><svg class="brandmark"><use href="#i-brand"/></svg><span>STEP3D<span class="brand-tail">.Lab</span></span></a>
+    <nav class="navlinks" aria-label="Разделы страницы">
+      <a href="#model" aria-current="location">Модель</a><a href="#dimensions">Размеры</a><a href="#print">Печать</a>
+    </nav>
+    <a class="github" aria-label="Открыть проект на GitHub" href="https://github.com/STEP3DLab/print3D/tree/main/models/winter-nocturne"><svg class="icon"><use href="#i-source"/></svg><span>GitHub</span><svg class="icon external"><use href="#i-out"/></svg></a>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="hero" id="model">
+    <div class="model-column">
+      <div class="stage" data-view="model" data-ready="loading">
+        <div class="stage-top">
+          <div class="view-tabs" role="group" aria-label="Вид модели">
+            <button type="button" id="tab-model" aria-pressed="true"><svg class="icon"><use href="#i-cube"/></svg>3D-модель</button>
+            <button type="button" id="tab-drawing" aria-pressed="false"><svg class="icon"><use href="#i-ruler"/></svg>Чертёж</button>
+          </div>
+          <button class="floating" id="fullscreen" type="button" aria-label="На весь экран" aria-pressed="false" title="На весь экран"><svg class="icon"><use href="#i-expand"/></svg></button>
+        </div>
+        <div class="visual">
+          <div id="viewport">
+            <div class="poster" aria-hidden="true"></div>
+            <canvas id="model-canvas" tabindex="0" aria-label="Кружка в 3D. Стрелки поворачивают, плюс и минус меняют масштаб, ноль возвращает исходный вид."></canvas>
+            <span id="viewer-status" role="status">Загрузка модели…</span>
+          </div>
+          <div id="sheet" hidden><img src="./assets/drawing.svg" alt="Продольный разрез и вид сверху с габаритами 115 × 82 × 94 мм, толщиной стенки 3,2 мм и дна 5 мм."></div>
+        </div>
+        <div class="stage-bottom">
+          <div class="interaction"><svg class="icon"><use href="#i-turn"/></svg><span id="view-hint">Потяните, чтобы повернуть</span></div>
+          <div class="tools-model" id="tools-model" role="group" aria-label="Управление камерой">
+            <button type="button" id="zoom-out" aria-label="Отдалить" title="Отдалить" data-requires-model disabled><svg class="icon"><use href="#i-minus"/></svg></button>
+            <button type="button" id="zoom-in" aria-label="Приблизить" title="Приблизить" data-requires-model disabled><svg class="icon"><use href="#i-plus"/></svg></button>
+            <span class="vrule" aria-hidden="true"></span>
+            <button type="button" id="reset" aria-label="Исходный вид" title="Исходный вид" data-requires-model disabled><svg class="icon"><use href="#i-reset"/></svg></button>
+          </div>
+          <a hidden href="./downloads/winter-nocturne-drawing.pdf" download id="open-sheet"><svg class="icon"><use href="#i-download"/></svg>PDF</a>
+        </div>
+      </div>
+      <div class="figure-caption">
+        <span class="finish-heading">Поверхность</span>
+        <div class="finish-switch" role="group" aria-label="Поверхность модели">
+          <button class="finish glaze" type="button" data-finish="glaze" data-requires-model disabled aria-pressed="true" aria-label="Показать роспись" title="Роспись"><span></span></button>
+          <button class="finish clay" type="button" data-finish="plain" data-requires-model disabled aria-pressed="false" aria-label="Показать модель без росписи" title="Без росписи"><span></span></button>
+        </div>
+        <span id="finish-name">Роспись</span>
+      </div>
+    </div>
+
+    <div class="overview">
+      <div class="category"><span></span>Посуда <b>/</b> CAD-модель</div>
+      <h1>Зимний <br><em>ноктюрн</em></h1>
+      <p class="intro">Кружка с кобальтовой росписью. Золотой месяц, купола и заснеженные крыши опоясывают корпус тонкой панорамой.</p>
+      <dl class="quick-facts">
+        <div><dt>Высота</dt><dd>94 <small>мм</small></dd></div>
+        <div><dt>Диаметр</dt><dd>82 <small>мм</small></dd></div>
+        <div><dt>До края</dt><dd>319 <small>мл</small></dd></div>
+      </dl>
+      <div class="downloads">
+        <a class="download primary" href="./downloads/winter-nocturne.stl" download><svg class="icon"><use href="#i-download"/></svg><span>Скачать STL</span><small id="stl-size">4,0 МБ</small></a>
+        <a class="download secondary" href="./downloads/winter-nocturne.step" download><svg class="icon"><use href="#i-cube"/></svg><span>Скачать STEP</span><small id="step-size">152 КБ</small></a>
+      </div>
+      <p class="scale-note">Форма восстановлена по фотографии. Размеры модели подобраны по пропорциям.</p>
+    </div>
+  </article>
+
+  <div class="details">
+    <section id="dimensions" aria-labelledby="dim-title">
+      <div class="section-title"><svg class="icon"><use href="#i-ruler"/></svg><h2 id="dim-title">Размеры</h2></div>
+      <dl class="spec-table">
+        <div><dt>Ширина с ручкой</dt><dd>115 мм</dd></div>
+        <div><dt>Наружный диаметр по краю</dt><dd>82 мм</dd></div>
+        <div><dt>Диаметр ножки</dt><dd>64 мм</dd></div>
+        <div><dt>Высота</dt><dd>94 мм</dd></div>
+        <div><dt>Толщина боковой стенки</dt><dd>3,2 мм</dd></div>
+        <div><dt>Толщина дна</dt><dd>5 мм</dd></div>
+      </dl>
+      <div class="textlinks"><button type="button" id="view-drawing">Посмотреть чертёж <svg class="icon"><use href="#i-arrow"/></svg></button><a href="./downloads/winter-nocturne-drawing.pdf" download>Скачать PDF <svg class="icon"><use href="#i-download"/></svg></a></div>
+    </section>
+    <section id="print" aria-labelledby="print-title">
+      <div class="section-title"><svg class="icon"><use href="#i-layers"/></svg><h2 id="print-title">Для печати</h2></div>
+      <ul class="print-list">
+        <li><svg class="icon"><use href="#i-base"/></svg><div><strong>Дном на стол</strong><p>Откройте STL в слайсере и выберите миллиметры. Корпус и ручка образуют одну деталь.</p></div></li>
+        <li><svg class="icon"><use href="#i-layers"/></svg><div><strong>Слой 0,2 мм</strong><p>Начальная настройка для FDM с соплом 0,4 мм. STL содержит однотонную геометрию, роспись доступна в 3D-просмотре.</p></div></li>
+        <li><svg class="icon"><use href="#i-support"/></svg><div><strong>Поддержки под ручкой</strong><p>Проверьте нависающие участки ручки в предпросмотре слоёв перед печатью.</p></div></li>
+      </ul>
+      <p class="food-note"><svg class="icon"><use href="#i-info"/></svg><span>Для горячих напитков нужны материал и технология, подходящие для пищевого контакта при рабочей температуре.</span></p>
+    </section>
+  </div>
+  <noscript><p class="noscript">Для вращения модели включите JavaScript. Размеры, чертёж PDF и файлы для скачивания доступны на этой странице.</p></noscript>
+</main>
+<footer><div class="wrap foot-inner"><span class="footbrand">STEP3D<span>.Lab</span></span><a href="https://github.com/STEP3DLab/print3D/tree/main/models/winter-nocturne/cad">Исходники CAD <svg class="icon"><use href="#i-out"/></svg></a></div></footer>
+</body>
+</html>
